@@ -1,0 +1,6 @@
+.minikube/
+.kube/
+*.log
+.env
+.env.*
+!.env.example

@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx-service
+  labels:
+    lab: devops-lab9
+spec:
+  selector:
+    app: nginx              # Trỏ đến pods có label app=nginx
+  ports:
+  - protocol: TCP
+    port: 80                # Port của Service
+    targetPort: 80          # Port của Container
+  type: ClusterIP           # Chỉ truy cập trong cluster
+
